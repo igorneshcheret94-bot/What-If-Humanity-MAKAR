@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="MAKAR Remonty — ремонт квартир, укладка плитки и внутренняя отделка на Кипре.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MAKAR Remonty — ремонт и отделка">
+  <meta property="og:description" content="Укладка плитки, ремонт квартир и качественная внутренняя отделка.">
+  <meta property="og:image" content="https://igorneshcheret94-bot.github.io/What-If-Humanity-MAKAR/assets/hero.jpg">
+  <title>MAKAR Remonty — ремонт и отделка</title>
+  <link rel="icon" href="assets/makar-ru.svg">
+  <style>
+    :root{--black:#080808;--turquoise:#00d5e5;--cream:#f4f6f5;--muted:#66706d;--line:#dde3e0}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--black);background:#fff;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.08}h1{font-size:clamp(46px,7vw,78px);letter-spacing:-.055em}h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.045em}h3{font-size:20px}:focus-visible{outline:3px solid var(--turquoise);outline-offset:4px}[hidden]{display:none!important}
+    .demo-ribbon{background:#dff8fa;color:#17494d;text-align:center;padding:8px 12px;font-size:12px;font-weight:800}
+    .header{position:sticky;top:0;z-index:30;background:rgba(8,8,8,.94);color:#fff;border-bottom:1px solid #ffffff12;backdrop-filter:blur(14px)}
+    .nav{max-width:1180px;height:78px;margin:auto;padding:0 24px;display:flex;align-items:center;gap:22px}.brand img{height:46px;width:auto}.nav-links{display:flex;gap:22px;margin-left:auto}.nav-links a{font-size:14px;font-weight:750}.lang-switch{display:flex;border:1px solid #ffffff30;border-radius:999px;padding:3px}.lang-switch button{border:0;background:transparent;color:#fff;min-height:38px;padding:7px 10px;border-radius:999px;font-weight:850}.lang-switch button.active{background:var(--turquoise);color:#081416}
+    .menu-button{display:none;width:44px;height:44px;border:1px solid #ffffff30;border-radius:8px;background:transparent;color:#fff}.menu-button span{display:block;width:18px;height:2px;background:#fff;margin:4px auto}
+    .mobile-menu{background:#080808;color:#fff;padding:8px 16px 18px}.mobile-menu a{display:block;padding:12px 8px;border-top:1px solid #ffffff12}
+    .hero{min-height:650px;position:relative;display:flex;align-items:end;color:#fff;background:#151917;overflow:hidden}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,8,.9),rgba(8,8,8,.44) 62%,rgba(8,8,8,.15))}
+    .hero-inner{position:relative;z-index:2;width:min(1180px,100%);margin:auto;padding:90px 24px}.hero-copy{max-width:720px}.hero-eyebrow{color:var(--turquoise);font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.hero h1{margin:18px 0}.hero-lead{max-width:620px;font-size:20px;color:#e8eeec}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:30px}.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;border:1px solid transparent;padding:12px 18px;font-weight:850}.btn-primary{background:var(--turquoise);color:#071416}.btn-dark{background:var(--black);color:#fff}.btn-light{background:#fff;color:var(--black)}.btn-outline-light{border-color:#ffffff55;color:#fff}
+    .container{max-width:1180px;margin:auto;padding:82px 24px}.eyebrow{color:#168892;font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.section-head{margin-bottom:32px}.section-head h2{margin:8px 0 14px}.section-head p{max-width:680px;color:var(--muted)}
+    .services{background:var(--cream)}.service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.service-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}.service-card img{width:100%;height:190px;object-fit:cover}.service-body{padding:18px}.service-body h3{margin-bottom:8px}.service-body p{color:var(--muted);font-size:14px}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.gallery-item{border:0;padding:0;background:none;cursor:pointer;border-radius:12px;overflow:hidden;position:relative}.gallery-item img{width:100%;height:280px;object-fit:cover;transition:transform .35s}.gallery-item:hover img{transform:scale(1.03)}.gallery-label{position:absolute;left:12px;bottom:12px;background:#080808b8;color:#fff;border-radius:999px;padding:7px 10px;font-size:12px;font-weight:800}.demo-label{color:#6e786f;font-size:12px;margin-top:12px}
+    .benefits{background:var(--black);color:#fff}.benefits-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.benefit{border:1px solid #ffffff20;border-radius:14px;padding:22px}.benefit strong{display:block;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--turquoise);color:#071416;margin-bottom:15px}.benefit p{color:#cbd4d1;font-size:14px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact-card{border:1px solid var(--line);border-radius:16px;padding:24px}.contact-card small{display:block;color:var(--muted);margin-bottom:4px}.contact-card strong{font-size:22px}.contact-card .actions{margin-top:16px}.social-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.social-row a{border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-weight:800}
+    footer{background:#080808;color:#fff}.footer-inner{max-width:1180px;margin:auto;padding:34px 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner img{height:42px}.footer-inner p{color:#bbc5c1;font-size:13px}
+    .lightbox{position:fixed;inset:0;z-index:50;background:#000e;display:grid;place-items:center;padding:24px}.lightbox img{max-height:86vh;max-width:min(1100px,92vw);object-fit:contain;border-radius:8px}.lightbox button{position:absolute;top:18px;right:18px;width:44px;height:44px;border:1px solid #ffffff55;border-radius:50%;background:#080808;color:#fff;font-size:24px}
+    @media(max-width:900px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.benefits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-links{display:none}.menu-button{display:block}.lang-switch{margin-left:auto}}
+    @media(max-width:680px){.nav{height:68px;padding-inline:16px}.nav-links{display:none}.brand img{height:40px}.hero{min-height:580px}.hero-inner{padding:70px 16px}.hero h1{font-size:46px}.hero-lead{font-size:16px}.actions{display:grid;grid-template-columns:1fr}.actions .btn{width:100%}.container{padding:58px 16px}.service-grid{grid-template-columns:1fr}.service-card img{height:220px}.gallery-grid{grid-template-columns:1fr}.gallery-item img{height:260px}.benefits-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.footer-inner{padding-inline:16px}.lang-switch{margin-left:auto}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="demo-ribbon" data-i18n="demo">Демонстрационный концепт. Не является официальным сайтом MAKAR Remonty.</div>
+  <header class="header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="MAKAR Remonty">
+        <img id="brandLogo" src="assets/makar-ru.svg" alt="MAKAR Remonty">
+      </a>
+      <div class="nav-links">
+        <a href="#services" data-i18n="navServices">Услуги</a>
+        <a href="#gallery" data-i18n="navWorks">Наши работы</a>
+        <a href="#advantages" data-i18n="navAdvantages">Преимущества</a>
+        <a href="#contact" data-i18n="navContact">Контакты</a>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="active" data-lang="ru">RU</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#services" data-i18n="navServices">Услуги</a>
+      <a href="#gallery" data-i18n="navWorks">Наши работы</a>
+      <a href="#advantages" data-i18n="navAdvantages">Преимущества</a>
+      <a href="#contact" data-i18n="navContact">Контакты</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <img src="assets/hero.jpg" alt="Современный отремонтированный интерьер">
+      <div class="hero-inner"><div class="hero-copy">
+        <div class="hero-eyebrow">MAKAR REMONTY · CYPRUS</div>
+        <h1 data-i18n="heroTitle">Ремонт и отделка помещений</h1>
+        <p class="hero-lead" data-i18n="heroText">Укладка плитки, ремонт квартир и качественная внутренняя отделка. Аккуратная работа и внимание к деталям.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="tel:+35797975664" data-i18n="callCyprus">Позвонить на Кипр</a>
+          <a class="btn btn-light" id="whatsappHero" href="https://wa.me/48604797980?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D1%8B%D1%85%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%85" data-i18n="whatsapp">Написать в WhatsApp</a>
+          <a class="btn btn-outline-light" href="#gallery" data-i18n="ourWorks">Наши работы</a>
+        </div>
+      </div></div>
+    </section>
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-i18n="servicesEyebrow">УСЛУГИ</div><h2 data-i18n="servicesTitle">Что мы делаем</h2><p data-i18n="servicesIntro">Основные направления ремонта и отделки для жилых помещений.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><img src="assets/tile.jpg" alt="Укладка плитки"><div class="service-body"><h3 data-i18n="service1">Укладка плитки</h3><p data-i18n="service1Text">Аккуратная укладка напольной и настенной плитки с вниманием к линиям и стыкам.</p></div></article>
+          <article class="service-card"><img src="assets/bathroom.jpg" alt="Ремонт ванной комнаты"><div class="service-body"><h3 data-i18n="service2">Ремонт ванной комнаты</h3><p data-i18n="service2Text">Комплексная отделка ванной комнаты и обновление функциональных зон.</p></div></article>
+          <article class="service-card"><img src="assets/interior.jpg" alt="Внутренняя отделка"><div class="service-body"><h3 data-i18n="service3">Внутренняя отделка</h3><p data-i18n="service3Text">Черновая и чистовая отделка с аккуратной подготовкой поверхностей.</p></div></article>
+          <article class="service-card"><img src="assets/apartment.jpg" alt="Ремонт квартиры"><div class="service-body"><h3 data-i18n="service4">Ремонт квартир</h3><p data-i18n="service4Text">Комплексный ремонт жилых помещений с индивидуальным подходом к каждой задаче.</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section id="gallery">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-i18n="galleryEyebrow">ПОРТФОЛИО</div><h2 data-i18n="galleryTitle">Наши работы</h2><p data-i18n="galleryText">Демонстрационные фотографии для ознакомления с визуальным стилем работ.</p></div>
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-full="assets/work-1.jpg"><img src="assets/work-1.jpg" alt="Демонстрационный ремонт интерьера"><span class="gallery-label" data-i18n="demoPhoto">Демо-фото</span></button>
+          <button class="gallery-item" type="button" data-full="assets/work-2.jpg"><img src="assets/work-2.jpg" alt="Демонстрационная кухня после ремонта"><span class="gallery-label" data-i18n="demoPhoto">Демо-фото</span></button>
+          <button class="gallery-item" type="button" data-full="assets/work-3.jpg"><img src="assets/work-3.jpg" alt="Демонстрационная отделка помещения"><span class="gallery-label" data-i18n="demoPhoto">Демо-фото</span></button>
+        </div>
+        <p class="demo-label" data-i18n="galleryNote">Фотографии являются демонстрационными примерами и не подтверждают конкретные работы MAKAR Remonty.</p>
+      </div>
+    </section>
+    <section class="benefits" id="advantages">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-i18n="advantagesEyebrow">ПОДХОД К РАБОТЕ</div><h2 data-i18n="advantagesTitle">Что важно нам</h2></div>
+        <div class="benefits-grid">
+          <article class="benefit"><strong>01</strong><h3 data-i18n="adv1">Аккуратность</h3><p data-i18n="adv1Text">Чистая подготовка и внимание к итоговой поверхности.</p></article>
+          <article class="benefit"><strong>02</strong><h3 data-i18n="adv2">Детали</h3><p data-i18n="adv2Text">Ровные стыки, согласованные линии и качественная отделка.</p></article>
+          <article class="benefit"><strong>03</strong><h3 data-i18n="adv3">Индивидуальный подход</h3><p data-i18n="adv3Text">Решение по размерам, материалам и особенностям помещения.</p></article>
+          <article class="benefit"><strong>04</strong><h3 data-i18n="adv4">Прямая связь</h3><p data-i18n="adv4Text">Быстрый контакт с мастером через телефон или WhatsApp.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow" data-i18n="contactEyebrow">КОНТАКТЫ</div><h2 data-i18n="contactTitle">Связаться с MAKAR Remonty</h2></div>
+        <div class="contact-grid">
+          <article class="contact-card"><small data-i18n="cyprusPhone">Телефон на Кипре</small><strong>+357 97 97 5664</strong><div class="actions"><a class="btn btn-dark" href="tel:+35797975664" data-i18n="callNow">Позвонить</a></div></article>
+          <article class="contact-card"><small data-i18n="polandWhatsApp">WhatsApp Польша</small><strong>+48 604 797 980</strong><div class="actions"><a class="btn btn-primary" id="whatsappContact" href="https://wa.me/48604797980?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BE%D0%B1%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%BD%D1%8B%D1%85%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%85" data-i18n="writeWhatsApp">Написать в WhatsApp</a></div></article>
+        </div>
+        <div class="social-row">
+          <a href="https://www.instagram.com/makar_remonty/" target="_blank" rel="noopener">Instagram @makar_remonty</a>
+          <a href="https://www.facebook.com/search/top?q=Makar%20Remonty" target="_blank" rel="noopener">Facebook Makar Remonty</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="footer-inner"><img id="footerLogo" src="assets/makar-ru.svg" alt="MAKAR Remonty"><p data-i18n="footer">Демонстрационная концепция сайта. Не является официальным сайтом MAKAR Remonty.</p></div></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden><button type="button" id="lightboxClose" aria-label="Close">×</button><img id="lightboxImage" alt=""></div>
+  <script>
+    const copy={
+      ru:{demo:"Демонстрационный концепт. Не является официальным сайтом MAKAR Remonty.",navServices:"Услуги",navWorks:"Наши работы",navAdvantages:"Преимущества",navContact:"Контакты",heroTitle:"Ремонт и отделка помещений",heroText:"Укладка плитки, ремонт квартир и качественная внутренняя отделка. Аккуратная работа и внимание к деталям.",callCyprus:"Позвонить на Кипр",whatsapp:"Написать в WhatsApp",ourWorks:"Наши работы",servicesEyebrow:"УСЛУГИ",servicesTitle:"Что мы делаем",servicesIntro:"Основные направления ремонта и отделки для жилых помещений.",service1:"Укладка плитки",service1Text:"Аккуратная укладка напольной и настенной плитки с вниманием к линиям и стыкам.",service2:"Ремонт ванной комнаты",service2Text:"Комплексная отделка ванной комнаты и обновление функциональных зон.",service3:"Внутренняя отделка",service3Text:"Черновая и чистовая отделка с аккуратной подготовкой поверхностей.",service4:"Ремонт квартир",service4Text:"Комплексный ремонт жилых помещений с индивидуальным подходом.",galleryEyebrow:"ПОРТФОЛИО",galleryTitle:"Наши работы",galleryText:"Демонстрационные фотографии для ознакомления с визуальным стилем работ.",demoPhoto:"Демо-фото",galleryNote:"Фотографии являются демонстрационными примерами и не подтверждают конкретные работы MAKAR Remonty.",advantagesEyebrow:"ПОДХОД К РАБОТЕ",advantagesTitle:"Что важно нам",adv1:"Аккуратность",adv1Text:"Чистая подготовка и внимание к итоговой поверхности.",adv2:"Детали",adv2Text:"Ровные стыки, согласованные линии и качественная отделка.",adv3:"Индивидуальный подход",adv3Text:"Решение по размерам, материалам и особенностям помещения.",adv4:"Прямая связь",adv4Text:"Быстрый контакт с мастером через телефон или WhatsApp.",contactEyebrow:"КОНТАКТЫ",contactTitle:"Связаться с MAKAR Remonty",cyprusPhone:"Телефон на Кипре",polandWhatsApp:"WhatsApp Польша",callNow:"Позвонить",writeWhatsApp:"Написать в WhatsApp",footer:"Демонстрационная концепция сайта. Не является официальным сайтом MAKAR Remonty."},
+      en:{demo:"Demonstration concept. Not an official MAKAR Remonty website.",navServices:"Services",navWorks:"Our work",navAdvantages:"Why us",navContact:"Contact",heroTitle:"Renovation and interior finishing",heroText:"Tile installation, apartment renovation and high-quality interior finishing. Careful work and attention to detail.",callCyprus:"Call Cyprus",whatsapp:"Message on WhatsApp",ourWorks:"Our work",servicesEyebrow:"SERVICES",servicesTitle:"What we do",servicesIntro:"Core renovation and finishing services for residential spaces.",service1:"Tile installation",service1Text:"Careful floor and wall tile installation with attention to lines and joints.",service2:"Bathroom renovation",service2Text:"Complete bathroom finishing and renewal of functional areas.",service3:"Interior finishing",service3Text:"Base and final finishing with careful surface preparation.",service4:"Apartment renovation",service4Text:"Complete residential renovation tailored to each task.",galleryEyebrow:"PORTFOLIO",galleryTitle:"Our work",galleryText:"Demonstration photos showing a possible visual style.",demoPhoto:"Demo photo",galleryNote:"The photographs are demonstration examples and do not confirm specific MAKAR Remonty projects.",advantagesEyebrow:"OUR APPROACH",advantagesTitle:"What matters",adv1:"Careful work",adv1Text:"Clean preparation and attention to the finished surface.",adv2:"Details",adv2Text:"Straight joints, consistent lines and careful finishing.",adv3:"Individual approach",adv3Text:"Solutions for the size, materials and features of each space.",adv4:"Direct contact",adv4Text:"Fast contact with the craftsperson by phone or WhatsApp.",contactEyebrow:"CONTACT",contactTitle:"Contact MAKAR Remonty",cyprusPhone:"Phone in Cyprus",polandWhatsApp:"WhatsApp Poland",callNow:"Call",writeWhatsApp:"Write on WhatsApp",footer:"Demonstration website concept. Not an official MAKAR Remonty website."}
+    };
+    let lang="ru";
+    function render(){
+      document.documentElement.lang=lang;
+      document.querySelectorAll("[data-i18n]").forEach(el=>{const value=copy[lang][el.dataset.i18n];if(value)el.textContent=value});
+      document.querySelectorAll("[data-lang]").forEach(button=>button.classList.toggle("active",button.dataset.lang===lang));
+      document.getElementById("brandLogo").src=lang==="ru"?"assets/makar-ru.svg":"assets/makar-en.svg";
+      document.getElementById("footerLogo").src=lang==="ru"?"assets/makar-ru.svg":"assets/makar-en.svg";
+      const ru=lang==="ru";
+      document.getElementById("whatsappHero").href="https://wa.me/48604797980?text="+encodeURIComponent(ru?"Здравствуйте! хочу узнать о ремонтных работах":"Hello! I would like to ask about renovation work");
+      document.getElementById("whatsappContact").href="https://wa.me/48604797980?text="+encodeURIComponent(ru?"Здравствуйте! хочу узнать о ремонтных работах":"Hello! I would like to ask about renovation work");
+    }
+    document.querySelectorAll("[data-lang]").forEach(button=>button.addEventListener("click",()=>{lang=button.dataset.lang;render()}));
+    const menuButton=document.getElementById("menuButton"),mobileMenu=document.getElementById("mobileMenu");
+    menuButton.addEventListener("click",()=>{const open=mobileMenu.hidden;mobileMenu.hidden=!open;menuButton.setAttribute("aria-expanded",String(open));});
+    mobileMenu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{mobileMenu.hidden=true;menuButton.setAttribute("aria-expanded","false");}));
+    const lightbox=document.getElementById("lightbox"),lightboxImage=document.getElementById("lightboxImage");
+    document.querySelectorAll("[data-full]").forEach(button=>button.addEventListener("click",()=>{lightboxImage.src=button.dataset.full;lightbox.hidden=false;document.getElementById("lightboxClose").focus();}));
+    document.getElementById("lightboxClose").addEventListener("click",()=>{lightbox.hidden=true;lightboxImage.removeAttribute("src");});
+    lightbox.addEventListener("click",event=>{if(event.target===lightbox){lightbox.hidden=true;lightboxImage.removeAttribute("src");}});
+    render();
+  </script>
+</body>
+</html>

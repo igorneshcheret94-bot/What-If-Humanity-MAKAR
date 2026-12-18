@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 116" role="img" aria-label="MAKAR Remonty">
+  <rect width="430" height="116" rx="12" fill="#080808"/>
+  <g fill="#00d5e5">
+    <path d="M35 20h18l9 26 9-26h18v76H72V59l-10 37H53L43 59v37H35z"/>
+    <path d="M96 20h16l27 76h-18l-5-16h-25l-5 16H69zm7 20-8 25h16z"/>
+  </g>
+  <g fill="#fff">
+    <text x="152" y="53" font-family="Arial,sans-serif" font-size="34" font-weight="800">MAKAR</text>
+    <text x="154" y="82" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">РЕМОНТЫ</text>
+  </g>
+</svg>
